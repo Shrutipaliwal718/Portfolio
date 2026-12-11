@@ -2,227 +2,843 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shruti Paliwal | Frontend Developer</title>
-    <link rel="stylesheet" href="./Assets/CSS/portofolio1.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0f1a">
+  <meta name="description" content="Shruti Paliwal — Full-Stack Web Developer based in Indore, India. MCA student with React.js internship experience and MERN stack projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shruti Paliwal | Full-Stack Web Developer">
+  <meta property="og:description" content="Full-Stack Web Developer portfolio featuring React.js internship experience at Metatag Solutions, MERN stack projects, and live frontend applications.">
+  <title>Shruti Paliwal | Full-Stack Web Developer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='55%25' stop-color='%236d28d9'/%3E%3Cstop offset='100%25' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23ffffff'%3ESP%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./Assets/CSS/portofolio1.css">
+  <script src="./Assets/JS/main.js" defer></script>
 </head>
 
 <body>
-    <!-- section-1 start -->
-    <section class="navbar-sec" id="navbar-sec">
-        <div class="navbar">
-            <div class="logo">
-                <h2>Shruti</h2>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="site-logo" href="#top" aria-label="Shruti Paliwal — Home">
+        <span class="logo-mark" aria-hidden="true">SP</span>
+        <span class="logo-text">Shruti Paliwal</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="menu-cta-item">
+            <a class="nav-resume-link" href="./public/Shruti_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              Resume
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Indore, Madhya Pradesh, India
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">Shruti Paliwal</h1>
+          <p class="hero-role">Full-Stack Web Developer</p>
+
+          <p class="hero-summary">
+            MCA student with hands-on frontend and web application experience from my internship at Metatag Solutions. Focused on building responsive React.js interfaces and full-stack applications with Node.js, Express, MongoDB, and PostgreSQL.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              View Projects
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="./public/Shruti_Resume.pdf" download="Shruti_Paliwal_Resume.pdf">
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <ul class="hero-links" aria-label="Developer profiles">
+            <li>
+              <a href="https://github.com/Shrutipaliwal718" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                </svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/shruti-paliwal718" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                </svg>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="mailto:shrutipaliwal61@gmail.com">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                shrutipaliwal61@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <img
+              src="./Assets/images/image.png"
+              alt="Shruti Paliwal, Full-Stack Web Developer"
+              width="420"
+              height="420"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" tabindex="-1" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">About</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid reveal-on-scroll">
+          <div class="about-narrative">
+            <p class="lead-paragraph">
+              I am an MCA student at IPS Academy, Indore, with hands-on web development experience gained through a three-month internship at Metatag Solutions.
+            </p>
+            <p>
+              During my internship, I primarily contributed to React.js frontend development for an e-commerce and reseller platform, working on reusable UI components, responsive layouts, and API integration within a collaborative team workflow.
+            </p>
+            <p>
+              I am interested in building responsive and functional web applications across the full stack — pairing clean React.js interfaces with Node.js, Express.js, REST APIs, and MongoDB or PostgreSQL databases.
+            </p>
+            <div class="about-actions">
+              <a class="btn btn-secondary" href="./public/Shruti_Resume.pdf" download="Shruti_Paliwal_Resume.pdf">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download Resume
+              </a>
             </div>
+          </div>
+
+          <aside class="about-details glass-card" aria-label="Quick profile details">
+            <dl class="detail-list">
+              <div class="detail-item">
+                <dt>Role</dt>
+                <dd>Full-Stack Web Developer</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Location</dt>
+                <dd>Indore, Madhya Pradesh, India</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Current Study</dt>
+                <dd>MCA, IPS Academy, Indore</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Internship</dt>
+                <dd>Metatag Solutions (Aug – Nov 2026)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section section--tinted" id="skills" tabindex="-1" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">Skills</span>
+          <h2 id="skills-heading" class="section-title">Technical Stack</h2>
+          <p class="section-subtitle">
+            Technologies and tools I use to build responsive user interfaces, REST APIs, and full-stack web applications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group glass-card reveal-on-scroll">
+            <div class="skill-card-head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3 class="skill-group-title">Frontend</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript (ES6+)</li>
+              <li class="tag">React.js</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">Bootstrap</li>
+              <li class="tag">React Router</li>
+            </ul>
+          </article>
+
+          <article class="skill-group glass-card reveal-on-scroll">
+            <div class="skill-card-head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </span>
+              <h3 class="skill-group-title">Backend</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Node.js</li>
+              <li class="tag">Express.js</li>
+              <li class="tag">REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-group glass-card reveal-on-scroll">
+            <div class="skill-card-head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </span>
+              <h3 class="skill-group-title">Database</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">MongoDB</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-group glass-card reveal-on-scroll">
+            <div class="skill-card-head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <h3 class="skill-group-title">Authentication</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">JWT</li>
+              <li class="tag">Bcrypt</li>
+            </ul>
+          </article>
+
+          <article class="skill-group glass-card reveal-on-scroll">
+            <div class="skill-card-head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <h3 class="skill-group-title">Tools</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">Postman</li>
+              <li class="tag">VS Code</li>
+            </ul>
+          </article>
+
+          <article class="skill-group glass-card reveal-on-scroll">
+            <div class="skill-card-head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                </svg>
+              </span>
+              <h3 class="skill-group-title">Deployment</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Vercel</li>
+              <li class="tag">Netlify</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section (Timeline) -->
+    <section class="section" id="experience" tabindex="-1" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">Experience</span>
+          <h2 id="experience-heading" class="section-title">Internship Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal-on-scroll">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="experience-card glass-card">
+              <div class="experience-meta">
+                <div>
+                  <h3 class="experience-role">Web Development Intern</h3>
+                  <p class="experience-company">Metatag Solutions · Remote</p>
+                </div>
+                <p class="experience-duration">Aug 2026 – Nov 2026</p>
+              </div>
+
+              <ul class="experience-bullets">
+                <li>Contributed to the development of an e-commerce and reseller platform as part of a development team.</li>
+                <li>Worked primarily on React.js frontend components and responsive user interface development.</li>
+                <li>Gained exposure to API integration and application development workflows.</li>
+                <li>Collaborated with team members to implement features and improve the user experience.</li>
+              </ul>
+
+              <ul class="tag-list tag-list--subtle" aria-label="Technologies used during internship">
+                <li class="tag tag--muted">React.js</li>
+                <li class="tag tag--muted">JavaScript (ES6+)</li>
+                <li class="tag tag--muted">Responsive UI</li>
+                <li class="tag tag--muted">API Integration</li>
+                <li class="tag tag--muted">Git Workflow</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section--tinted" id="projects" tabindex="-1" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">Projects</span>
+          <h2 id="projects-heading" class="section-title">Projects &amp; Builds</h2>
+          <p class="section-subtitle">
+            Full-stack development, internship contributions, and interactive web applications.
+          </p>
+        </div>
+
+        <!-- Featured Full-Stack & Internship Projects -->
+        <div class="featured-projects-grid">
+          <article class="project-card project-card--featured glass-card reveal-on-scroll">
+            <div class="project-card-top">
+              <span class="badge badge--neutral">Internship Project · Metatag Solutions</span>
+            </div>
+            <h3 class="project-title">MShoppy – E-commerce and Reseller Platform</h3>
+            <p class="project-desc">
+              Contributed to a team-based e-commerce and reseller web platform during my internship at Metatag Solutions.
+            </p>
+            <ul class="project-highlights">
+              <li>Contributed to a team-based e-commerce and reseller platform during the internship.</li>
+              <li>Worked primarily on frontend development using React.js and responsive UI implementation.</li>
+              <li>Gained exposure to API integration and application workflows.</li>
+            </ul>
+            <ul class="tag-list tag-list--subtle" aria-label="MShoppy technologies">
+              <li class="tag tag--muted">React.js</li>
+              <li class="tag tag--muted">JavaScript (ES6+)</li>
+              <li class="tag tag--muted">Responsive UI</li>
+              <li class="tag tag--muted">REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="project-card project-card--featured glass-card reveal-on-scroll">
+            <div class="project-card-top">
+              <span class="badge badge--accent">In Progress · MERN Stack</span>
+            </div>
+            <h3 class="project-title">Eventora – Full-Stack Event Booking Platform</h3>
+            <p class="project-desc">
+              MERN stack application currently in progress, built for event discovery, event management, and ticket booking.
+            </p>
+            <ul class="project-highlights">
+              <li>Developed a MERN-based platform for event discovery, filtering, and ticket booking.</li>
+              <li>Implemented JWT authentication, email OTP verification, and Razorpay payment integration.</li>
+              <li>Built an admin dashboard for event management, booking approvals, and revenue tracking.</li>
+              <li>Integrated QR-based digital tickets and automated email notifications.</li>
+            </ul>
+            <ul class="tag-list tag-list--subtle" aria-label="Eventora technologies">
+              <li class="tag tag--muted">MongoDB</li>
+              <li class="tag tag--muted">Express.js</li>
+              <li class="tag tag--muted">React.js</li>
+              <li class="tag tag--muted">Node.js</li>
+              <li class="tag tag--muted">JWT</li>
+              <li class="tag tag--muted">Razorpay</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Live Frontend Projects -->
+        <div class="subsection-header">
+          <h3 class="subsection-title">Frontend &amp; JavaScript Projects</h3>
+          <p class="subsection-note">Live interactive applications built with HTML5, CSS3, and JavaScript.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal-on-scroll">
+            <div class="project-browser-bar" aria-hidden="true">
+              <span class="browser-dots"><span></span><span></span><span></span></span>
+              <span class="browser-label">hotelbill-generator.netlify.app</span>
+            </div>
+            <div class="project-media">
+              <img src="./Assets/images/hotel bill.png" alt="Screenshot of Hotel Bill Generator application" loading="lazy" width="600" height="360">
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Hotel Bill Generator</h4>
+              <p class="project-desc">
+                Web application for room selection, booking details, automatic GST bill calculation, booking confirmation, and bill printing.
+              </p>
+              <ul class="tag-list tag-list--subtle" aria-label="Hotel Bill Generator technologies">
+                <li class="tag tag--muted">HTML5</li>
+                <li class="tag tag--muted">CSS3</li>
+                <li class="tag tag--muted">Bootstrap</li>
+                <li class="tag tag--muted">JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://hotelbill-generator.netlify.app/" target="_blank" rel="noopener noreferrer">
+                  Live Demo
+                  <svg class="icon-svg icon-svg--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a class="btn btn-sm btn-outline" href="https://github.com/Shrutipaliwal718/Hotel-Bill-Generator" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-on-scroll">
+            <div class="project-browser-bar" aria-hidden="true">
+              <span class="browser-dots"><span></span><span></span><span></span></span>
+              <span class="browser-label">calculator-shruti.netlify.app</span>
+            </div>
+            <div class="project-media">
+              <img src="./Assets/images/calculator.png" alt="Screenshot of Calculator web application" loading="lazy" width="600" height="360">
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Calculator</h4>
+              <p class="project-desc">
+                Responsive calculator supporting real-time arithmetic operations, percentage calculation, clear, and delete functions.
+              </p>
+              <ul class="tag-list tag-list--subtle" aria-label="Calculator technologies">
+                <li class="tag tag--muted">HTML5</li>
+                <li class="tag tag--muted">CSS3</li>
+                <li class="tag tag--muted">JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://calculator-shruti.netlify.app/" target="_blank" rel="noopener noreferrer">
+                  Live Demo
+                  <svg class="icon-svg icon-svg--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a class="btn btn-sm btn-outline" href="https://github.com/Shrutipaliwal718/calculator" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-on-scroll">
+            <div class="project-browser-bar" aria-hidden="true">
+              <span class="browser-dots"><span></span><span></span><span></span></span>
+              <span class="browser-label">simon-shruti.netlify.app</span>
+            </div>
+            <div class="project-media">
+              <img src="./Assets/images/simon game.png" alt="Screenshot of Simon Game application" loading="lazy" width="600" height="360">
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Simon Game</h4>
+              <p class="project-desc">
+                Interactive memory game built with DOM manipulation and event handling featuring random color sequences, level progression, and input validation.
+              </p>
+              <ul class="tag-list tag-list--subtle" aria-label="Simon Game technologies">
+                <li class="tag tag--muted">HTML5</li>
+                <li class="tag tag--muted">CSS3</li>
+                <li class="tag tag--muted">JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://simon-shruti.netlify.app/" target="_blank" rel="noopener noreferrer">
+                  Live Demo
+                  <svg class="icon-svg icon-svg--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a class="btn btn-sm btn-outline" href="https://github.com/Shrutipaliwal718/Simon-Game" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-on-scroll">
+            <div class="project-browser-bar" aria-hidden="true">
+              <span class="browser-dots"><span></span><span></span><span></span></span>
+              <span class="browser-label">digital-clock-shruti.netlify.app</span>
+            </div>
+            <div class="project-media">
+              <img src="./Assets/images/clock.png" alt="Screenshot of Digital Clock application" loading="lazy" width="600" height="360">
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Digital Clock</h4>
+              <p class="project-desc">
+                Real-time digital clock displaying live time updates with a clean, minimal interface built using vanilla JavaScript.
+              </p>
+              <ul class="tag-list tag-list--subtle" aria-label="Digital Clock technologies">
+                <li class="tag tag--muted">HTML5</li>
+                <li class="tag tag--muted">CSS3</li>
+                <li class="tag tag--muted">JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://digital-clock-shruti.netlify.app/" target="_blank" rel="noopener noreferrer">
+                  Live Demo
+                  <svg class="icon-svg icon-svg--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a class="btn btn-sm btn-outline" href="https://github.com/Shrutipaliwal718/Digital-Clock" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section (Timeline) -->
+    <section class="section" id="education" tabindex="-1" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">Credentials</span>
+          <h2 id="education-heading" class="section-title">Education &amp; Certificates</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal-on-scroll">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="education-card glass-card">
+              <div class="education-header">
+                <span class="badge badge--accent">Pursuing</span>
+                <span class="education-year">2025 – Present</span>
+              </div>
+              <h3 class="education-degree">Master of Computer Applications (MCA)</h3>
+              <p class="education-institution">IPS Academy, Indore</p>
+              <p class="education-meta">Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal</p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal-on-scroll">
+            <span class="timeline-marker timeline-marker--muted" aria-hidden="true"></span>
+            <article class="education-card glass-card">
+              <div class="education-header">
+                <span class="badge badge--neutral">Completed</span>
+                <span class="education-year">2022 – 2025</span>
+              </div>
+              <h3 class="education-degree">Bachelor of Computer Applications (BCA)</h3>
+              <p class="education-institution">Vikram University, Ujjain</p>
+              <p class="education-meta">CGPA: 8.02 / 10</p>
+            </article>
+          </li>
+        </ol>
+
+        <div class="subsection-header">
+          <h3 class="subsection-title">Certificates</h3>
+          <p class="subsection-note">Completed internship and industry simulation credentials.</p>
+        </div>
+
+        <ul class="certifications-grid">
+          <li class="cert-card glass-card reveal-on-scroll">
+            <span class="cert-icon" aria-hidden="true">
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </span>
             <div>
-                <ul>
-                    <a href="#navbar-sec" style="text-decoration: none; color: white;">
-                        <li>Home</li>
-                    </a>
-                    <a href="#section-2" style="text-decoration: none; color: white;">
-                        <li>About</li>
-                    </a>
-                    <a href="#skills" style="text-decoration: none; color: white;">
-                        <li>Skills</li>
-                    </a>
-
-                    <a href="#projects" style="text-decoration: none; color: white;">
-                        <li>Projects</li>
-                    </a>
-                    <a href="#footer" style="text-decoration: none; color: white;">
-                        <li>Contact</li>
-                    </a>
-                </ul>
+              <span class="cert-title">Web Development Internship</span>
+              <span class="cert-issuer">Metatag Solutions</span>
             </div>
-        </div>
-        <div class="hello">
-            <div class="hello-content">
-                <h2>Hi, I'm <br> <span>Shruti Paliwal</span></h2>
-                <h3>Frontend Developer</h3>
-
-                <p class="web">
-                    Passionate about building responsive and user-friendly web applications.
-
-                    Skilled in HTML, CSS, Bootstrap and JavaScript. Currently learning React and the MERN Stack to
-                    build modern full-stack applications.
-                </p>
-                <a href="./Assets/Myresume/Shruti_Paliwal_Resume.pdf"><button>Download Resume</button></a>
+          </li>
+          <li class="cert-card glass-card reveal-on-scroll">
+            <span class="cert-icon" aria-hidden="true">
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </span>
+            <div>
+              <span class="cert-title">Data Analytics Job Simulation</span>
+              <span class="cert-issuer">Deloitte (Forage)</span>
             </div>
-            <div class="image">
-                <img src="./Assets/images/image.png" alt="image">
+          </li>
+          <li class="cert-card glass-card reveal-on-scroll">
+            <span class="cert-icon" aria-hidden="true">
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </span>
+            <div>
+              <span class="cert-title">Cybersecurity Analyst Job Simulation</span>
+              <span class="cert-issuer">Tata Group (Forage)</span>
             </div>
-        </div>
+          </li>
+          <li class="cert-card glass-card reveal-on-scroll">
+            <span class="cert-icon" aria-hidden="true">
+              <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </span>
+            <div>
+              <span class="cert-title">Introduction to Graphic Design: Basics of UI/UX</span>
+              <span class="cert-issuer">Simplilearn</span>
+            </div>
+          </li>
+        </ul>
+      </div>
     </section>
-    <!-- section-1 end -->
 
-    <!-- section-2 start -->
-    <section class="section-2" id="section-2">
-        <div class="about">
-            <div class="text">
-                <h2>About <span>Me</span></h2>
-                <p>
-                    Hi! I'm <span>Shruti Paliwal</span>, a passionate Web Developer with a strong foundation in HTML,
-                    CSS, Bootstrap, and JavaScript.
-
-                    I enjoy creating responsive, user-friendly, and modern websites. Currently, I am learning React and
-                    the MERN Stack to expand my full-stack development skills.
-
-                    I love solving real-world problems through code and continuously improving my knowledge by building
-                    practical projects.
-                </p>
+    <!-- Contact Section -->
+    <section class="section section--tinted" id="contact" tabindex="-1" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout glass-card reveal-on-scroll">
+          <div class="contact-intro">
+            <span class="section-index">Contact</span>
+            <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+            <p class="contact-text">
+              I am open to full-stack and frontend developer opportunities, internships, and collaborative web projects. Feel free to reach out by email or connect on LinkedIn and GitHub.
+            </p>
+            <div class="contact-primary-actions">
+              <button class="btn btn-primary" type="button" id="open-email-dialog">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                Send Email
+              </button>
+              <button class="btn btn-secondary" type="button" id="copy-email-btn" data-email="shrutipaliwal61@gmail.com">
+                <svg class="icon-svg icon-svg--sm copy-icon-default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <svg class="icon-svg icon-svg--sm copy-icon-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="copy-btn-label">Copy Email Address</span>
+              </button>
+              <span class="visually-hidden" id="copy-feedback" role="status" aria-live="polite"></span>
             </div>
-        </div>
-    </section>
-    <!-- section-2 end -->
+          </div>
 
-    <!-- section-3 start -->
-    <section class="expert-sec" id="skills">
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:shrutipaliwal61@gmail.com" data-email-trigger>
+              <span class="contact-card-icon" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <span class="contact-card-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">shrutipaliwal61@gmail.com</span>
+              </span>
+              <svg class="icon-svg icon-svg--xs contact-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <a class="contact-card" href="https://www.linkedin.com/in/shruti-paliwal718" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card-icon" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                </svg>
+              </span>
+              <span class="contact-card-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/shruti-paliwal718</span>
+              </span>
+              <svg class="icon-svg icon-svg--xs contact-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+
+            <a class="contact-card" href="https://github.com/Shrutipaliwal718" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card-icon" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                </svg>
+              </span>
+              <span class="contact-card-text">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/Shrutipaliwal718</span>
+              </span>
+              <svg class="icon-svg icon-svg--xs contact-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+
+            <a class="contact-card" href="tel:+918103013465">
+              <span class="contact-card-icon" aria-hidden="true">
+                <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <span class="contact-card-text">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 8103013465</span>
+              </span>
+              <svg class="icon-svg icon-svg--xs contact-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Email Composer Dialog -->
+    <dialog class="email-dialog glass-card" id="email-dialog" aria-labelledby="email-dialog-title">
+      <div class="email-dialog-header">
         <div>
-            <h2>My <span style="color: #FFA800;">Skills</span></h2>
+          <h3 id="email-dialog-title" class="email-dialog-title">Send Email</h3>
+          <p class="email-dialog-recipient">To: <span>shrutipaliwal61@gmail.com</span></p>
         </div>
-        <div class="web">
-            <div>
-                <img src="./Assets/images/frontend.jpg" alt="HTML" class="img">
-                <p>HTML5, CSS3 & Bootstrap</p>
-            </div>
-            <div>
-                <img src="./Assets/images/javascript.avif" alt="js" class="img">
-                <p>JavaScript & Responsive Design</p>
-            </div>
-            <div>
-                <img src="./Assets/images/vs github.gif" alt="tools" class="img">
-                <p>Git, GitHub, Netlify & VS Code</p>
-            </div>
+        <button class="dialog-close-btn" type="button" id="close-email-dialog" aria-label="Close email dialog">
+          <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form class="email-dialog-form" id="email-compose-form">
+        <div class="form-field">
+          <label for="email-subject">Subject</label>
+          <input id="email-subject" name="subject" type="text" placeholder="e.g. Frontend / Full-Stack Developer Opportunity" autocomplete="off">
         </div>
-    </section>
-    <!-- section-3 end -->
-
-    <!-- section-4 start -->
-    <!-- section-4 start -->
-    <section class="projects-sec" id="projects">
-
-        <div class="project-heading">
-            <h2>My <span style="color:#FFA800;">Projects</span></h2>
+        <div class="form-field">
+          <label for="email-message">Message</label>
+          <textarea id="email-message" name="message" rows="4" placeholder="Hi Shruti, I came across your portfolio..."></textarea>
         </div>
-
-        <div class="project-container">
-
-            <!-- Project 1 -->
-            <div class="project-card">
-                <img src="./Assets/images/calculator.png" alt="Calculator Project">
-
-                <h3>Calculator</h3>
-                <p>
-                    A simple calculator application built with HTML, CSS and JavaScript.
-                </p>
-                <div class="tech">
-                    HTML5 | CSS3 | JavaScript
-                </div>
-                <div class="project-btn">
-                    <a href="https://calculator-shruti.netlify.app/" target="_blank">
-                        <button>Live Demo</button>
-                    </a>
-                    <a href="https://github.com/Shrutipaliwal718/calculator" target="_blank">
-                        <button>GitHub</button>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-
-            <div class="project-card">
-                <img src="./Assets/images/hotel bill.png" alt="Hotel Bill Generator">
-                <h3>Hotel Bill Generator</h3>
-                <p>
-                    A web application that calculates hotel bills dynamically using JavaScript.
-                </p>
-                <div class="tech">
-                    HTML5 | CSS3 | JavaScript
-                </div>
-                <div class="project-btn">
-                    <a href="https://hotelbill-generator.netlify.app/" target="_blank">
-                        <button>Live Demo</button>
-                    </a>
-                    <a href="https://github.com/Shrutipaliwal718/Hotel-Bill-Generator" target="_blank">
-                        <button>GitHub</button>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-
-            <div class="project-card">
-                <img src="./Assets/images/simon game.png" alt="Simon Game">
-                <h3>Simon Game</h3>
-                <p>
-                    A memory game built with JavaScript where users repeat color sequences.
-                </p>
-                <div class="tech">
-                    HTML5 | CSS3 | JavaScript
-                </div>
-                <div class="project-btn">
-                    <a href="https://simon-shruti.netlify.app/" target="_blank">
-                        <button>Live Demo</button>
-                    </a>
-                    <a href="https://github.com/Shrutipaliwal718/Simon-Game" target="_blank">
-                        <button>GitHub</button>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-
-            <div class="project-card">
-                <img src="./Assets/images/clock.png" alt="Digital Clock">
-                <h3>Digital Clock</h3>
-                <p>
-                    A real-time digital clock built using HTML, CSS and JavaScript.
-                </p>
-                <div class="tech">
-                    HTML5 | CSS3 | JavaScript
-                </div>
-                <div class="project-btn">
-                    <a href="https://digital-clock-shruti.netlify.app/" target="_blank">
-                        <button>Live Demo</button>
-                    </a>
-                    <a href="https://github.com/Shrutipaliwal718/Digital-Clock" target="_blank">
-                        <button>GitHub</button>
-                    </a>
-                </div>
-            </div>
+        <div class="email-dialog-actions">
+          <a class="btn btn-primary" id="gmail-compose-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=shrutipaliwal61@gmail.com" target="_blank" rel="noopener noreferrer">
+            Open in Gmail
+          </a>
+          <a class="btn btn-secondary" id="mailto-compose-link" href="mailto:shrutipaliwal61@gmail.com">
+            Open Mail App
+          </a>
         </div>
+      </form>
+    </dialog>
+  </main>
 
-    </section>
-    <!-- section-4 end -->
-    <!-- section-4 end -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Shruti Paliwal</p>
+        <p class="footer-meta">Full-Stack Web Developer · Indore, Madhya Pradesh, India</p>
+      </div>
 
+      <ul class="footer-social" aria-label="Footer links">
+        <li>
+          <a href="https://www.linkedin.com/in/shruti-paliwal718" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+            </svg>
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shrutipaliwal718" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="mailto:shrutipaliwal61@gmail.com">
+            <svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            Email
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Shruti Paliwal. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
-<!-- footer section start -->
-<footer class="footer" id="footer">
-    <div class="footer-contact">
-        <p>
-            <strong>Let's Connect</strong><br>
-            Feel free to connect with me through social media or email.
-        </p>
-        <div class="footer-social-media">
-            <a href="https://www.linkedin.com/in/shruti-paliwal718" target="_blank">
-                <img src="./Assets/icons/devicon_linkedin.png" alt="linkedin" class="social">
-            </a>
-            <a href="https://github.com/Shrutipaliwal718" target="_blank">
-                <img src="./Assets/icons/icons8-github-30.png" alt="github" class="social">
-            </a>
-        </div>
-        <p style="margin-top: 0.6%; margin-bottom: 0%;">8103013465</p>
-        <a href="mailto:shrutipaliwal61@gmail.com" style="text-decoration: none;" target="_blank">
-            <p style="padding-top: 0px; color: white;">shrutipaliwal61@gmail.com</p>
-        </a>
-    </div>
-    <div class="footer-copyright">
-        <p>@Copyright. All rights Reserved by Shruti Paliwal</p>
-    </div>
-    
-</footer>
-<!-- footer section end  -->
 
 </html>
